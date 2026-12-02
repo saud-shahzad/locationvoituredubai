@@ -1,67 +1,3 @@
-import Head from 'next/head'
-import Header from '@components/Header'
-import Footer from '@components/Footer'
-
-export default function Home() {
-  return (
-    <div className="container">
-      <Head>
-    <meta name="google-site-verification" content="xi3LCXwzZC7EdFskSZTQQP_YI5UMeAm2URVqQkPGc_4" />
-        <title>Découvrez la Location de Voiture à Dubaï | Offres Exclusives</title>
-        <link rel="icon" href="/favicon.ico" />
-      </Head>
-
-      <main>
-        <Header title="Location voiture Dubai : Meilleures offres et astuces" />
-
-   <div className="car-card-container">
-
-  {/* Land Cruiser Card */}
-  <div className="car-card">
-    <img
-      src="/Land-Cruiser-Rental-Dubai.png"
-      alt="Land Cruiser Rental Dubai"
-      className="car-image"
-    />
-    <span className="category-badge">7 Seater SUV</span>
-    <h3 className="car-title">Toyota Land Cruiser LC 300 2024</h3>
-    <p className="car-price">
-      <span className="discounted-price">500 AED</span> <del className="original-price">650 AED</del> / Day
-    </p>
-    <a
-      href="https://api.whatsapp.com/send?phone=971522887844&text=Hi, I want to rent the Toyota Land Cruiser LC 300 2024 at 500 AED/day from carrentaldubai.web.app. Is it available?"
-      className="whatsapp-btn"
-      target="_blank"
-    >
-      <i className="fa fa-whatsapp"></i> Book via WhatsApp
-    </a>
-  </div>
-
-  {/* Mustang Card */}
-  <div className="car-card">
-    <img
-      src="/mustang-rent-a-car-dubai.png"
-      alt="Mustang Rental Dubai"
-      className="car-image"
-    />
-    <span className="category-badge">Sports Car</span>
-    <h3 className="car-title">Ford Mustang GT V8</h3>
-    <p className="car-price">
-      <span className="discounted-price">400 AED</span> <del className="original-price">580 AED</del> / Day
-    </p>
-    <a
-      href="https://api.whatsapp.com/send?phone=971522887844&text=Hi, I want to rent the Ford Mustang GT V8 at 400 AED/day from carrentaldubai.web.app. Is it available?"
-      className="whatsapp-btn"
-      target="_blank"
-    >
-      <i className="fa fa-whatsapp"></i> Book via WhatsApp
-    </a>
-  </div>
-
-  {/* Mercedes G63 AMG 2025 Card */}
-  <div className="car-card">
-    <img
-      src="/Mercedes-G63-AMG-2025-Rental-Dubai.jpg"
       alt="Mercedes G63 AMG 2025 Rental Dubai"
       className="car-image"
     />
@@ -81,6 +17,10 @@ export default function Home() {
 
 </div>
 
+
+<p className="description">
+For another spacious SUV option, visit the <a href="https://xcarrental.com/car/nissan-patrol/">Nissan Patrol Rental Dubai</a> page.
+</p>
 
 <p className="description">
 À la recherche de la liberté de parcourir Dubaï à votre rythme, sans contraintes ni horaires fixes ? La location de voiture à Dubaï se présente comme une solution idéale, offrant flexibilité et confort pour découvrir la ville des superlatifs selon vos envies. Que vous souhaitiez parcourir les vastes étendues du désert, visiter les somptueux sites touristiques ou simplement vous déplacer avec aisance entre vos rendez-vous d’affaires, <a href="https://renterpoint.com/fr/" target="_blank">Renter Point</a> vous permet de louer une voiture à Dubaï et d’enrichir votre expérience de voyage tout en répondant à vos besoins spécifiques. Avec un large éventail d’options, de la location de voiture de luxe à Dubaï aux solutions plus économiques, la possibilité de personnaliser votre expérience de mobilité n'a jamais été aussi accessible.
@@ -110,7 +50,7 @@ Terminal 3
            <p className="description">
 Au Terminal 3, très fréquenté, des agences réputées comme Europcar et Goldcar vous accueillent 24h/24. Europcar met l'accent sur des solutions de mobilité flexibles et fiables, qu'il s'agisse d'une location pour un voyageur solo, une famille ou un professionnel. Goldcar, de son côté, propose des tarifs réduits en basse saison et une assurance tous risques pour un voyage en toute tranquillité.
 
-Que vous atterrissiez au Terminal 1, 2 ou 3, vous trouverez facilement une agence répondant à vos besoins spécifiques de <a href="https://carrentaldxb.com/fr/dubai/">Location Voiture Dubaï Aéroport</a>. N'hésitez pas à comparer les offres pour dénicher le meilleur rapport qualité-prix.
+Que vous atterrissiez au Terminal 1, 2 ou 3, vous trouverez facilement une agence répondant à vos besoins spécifiques de Location Voiture Dubaï Aéroport. N'hésitez pas à comparer les offres pour dénicher le meilleur rapport qualité-prix.
     </p>
            <p className="description">
 Comparaison des voitures disponibles
@@ -136,7 +76,7 @@ Voitures de luxe
            <p className="description">
 Rouler à Dubaï dans une voiture de luxe est une expérience unique. Des berlines haut de gamme comme l'Infiniti Q50 ou la Volvo S90 vous offrent élégance et raffinement. Pour un style plus sportif, optez pour des SUV de luxe tels que le Nissan Xterra ou le Range Rover. Avec leurs finitions soignées et leurs motorisations puissantes, ces véhicules sublimeront vos déplacements à Dubaï.
 
-Quelle que soit votre préférence, n'hésitez pas à comparer les tarifs et les options proposées par les différentes agences de location voiture Dubaï. Cela vous permettra de trouver la meilleure offre, adaptée à votre budget et à vos besoins spécifiques.
+Quelle que soit votre préférence, n'hésitez pas à comparer les tarifs et les options proposées par les différentes agences de <a href="https://xcarrental.com/fr/">location voiture Dubaï</a>. Cela vous permettra de trouver la meilleure offre, adaptée à votre budget et à vos besoins spécifiques.
     </p>
            <p className="description">
 Conclusion
