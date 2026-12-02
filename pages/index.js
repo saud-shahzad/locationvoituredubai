@@ -1,3 +1,67 @@
+import Head from 'next/head'
+import Header from '@components/Header'
+import Footer from '@components/Footer'
+
+export default function Home() {
+  return (
+    <div className="container">
+      <Head>
+    <meta name="google-site-verification" content="xi3LCXwzZC7EdFskSZTQQP_YI5UMeAm2URVqQkPGc_4" />
+        <title>Découvrez la Location de Voiture à Dubaï | Offres Exclusives</title>
+        <link rel="icon" href="/favicon.ico" />
+      </Head>
+
+      <main>
+        <Header title="Location voiture Dubai : Meilleures offres et astuces" />
+
+   <div className="car-card-container">
+
+  {/* Land Cruiser Card */}
+  <div className="car-card">
+    <img
+      src="/Land-Cruiser-Rental-Dubai.png"
+      alt="Land Cruiser Rental Dubai"
+      className="car-image"
+    />
+    <span className="category-badge">7 Seater SUV</span>
+    <h3 className="car-title">Toyota Land Cruiser LC 300 2024</h3>
+    <p className="car-price">
+      <span className="discounted-price">500 AED</span> <del className="original-price">650 AED</del> / Day
+    </p>
+    <a
+      href="https://api.whatsapp.com/send?phone=971522887844&text=Hi, I want to rent the Toyota Land Cruiser LC 300 2024 at 500 AED/day from carrentaldubai.web.app. Is it available?"
+      className="whatsapp-btn"
+      target="_blank"
+    >
+      <i className="fa fa-whatsapp"></i> Book via WhatsApp
+    </a>
+  </div>
+
+  {/* Mustang Card */}
+  <div className="car-card">
+    <img
+      src="/mustang-rent-a-car-dubai.png"
+      alt="Mustang Rental Dubai"
+      className="car-image"
+    />
+    <span className="category-badge">Sports Car</span>
+    <h3 className="car-title">Ford Mustang GT V8</h3>
+    <p className="car-price">
+      <span className="discounted-price">400 AED</span> <del className="original-price">580 AED</del> / Day
+    </p>
+    <a
+      href="https://api.whatsapp.com/send?phone=971522887844&text=Hi, I want to rent the Ford Mustang GT V8 at 400 AED/day from carrentaldubai.web.app. Is it available?"
+      className="whatsapp-btn"
+      target="_blank"
+    >
+      <i className="fa fa-whatsapp"></i> Book via WhatsApp
+    </a>
+  </div>
+
+  {/* Mercedes G63 AMG 2025 Card */}
+  <div className="car-card">
+    <img
+      src="/Mercedes-G63-AMG-2025-Rental-Dubai.jpg"
       alt="Mercedes G63 AMG 2025 Rental Dubai"
       className="car-image"
     />
